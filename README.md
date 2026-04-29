@@ -1,6 +1,6 @@
 # Smart Home Utility Tracker
 
-A modern, minimalist web application to track and visualize home utility expenses (Electricity, Gas, Water, etc.). Built with a React frontend and a FastAPI backend.
+web application to track and visualize home utility expenses (Electricity, Gas, Water...). Built with a React frontend and a FastAPI backend.
 
 ## Features
 - **Dashboard**: Real-time analytics with trend indicators (increase/decrease) and monthly spending charts.
